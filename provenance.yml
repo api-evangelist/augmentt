@@ -53,10 +53,13 @@ artifacts:
   heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-20.yml:
+    method: unknown
+    evidence: no authorship recorded
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-06T143934.yml:
+  kin/checks-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -125,6 +128,9 @@ artifacts:
   kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-13T214628.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/augmentt-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -190,9 +196,6 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   skills/augmentt-tenant-security-posture-brief.md:
-    method: generated
-    evidence: declared in the artifact
-  sla/augmentt-sla.yml:
     method: generated
     evidence: declared in the artifact
   terms/augmentt-terms-of-service.yml:
